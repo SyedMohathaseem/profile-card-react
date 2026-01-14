@@ -1,0 +1,127 @@
+/* =====================================================
+   Loader Component Styles - Skeleton Animation
+   ===================================================== */
+
+/* Skeleton Card Container */
+.skeletonCard {
+    background: var(--card-bg);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--card-border);
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: var(--card-shadow);
+}
+
+/* Skeleton Base Styles */
+.skeleton {
+    background: linear-gradient(90deg,
+            var(--skeleton-base) 25%,
+            var(--skeleton-shine) 50%,
+            var(--skeleton-base) 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite ease-in-out;
+    border-radius: var(--radius-sm);
+}
+
+/* Shimmer Animation */
+@keyframes shimmer {
+    0% {
+        background-position: 200% 0;
+    }
+
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+/* Profile Section Skeleton */
+.profileSection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+/* Circular Avatar Skeleton */
+.skeletonAvatar {
+    width: 120px;
+    height: 120px;
+    border-radius: var(--radius-full);
+    margin-bottom: 1rem;
+}
+
+/* Name Skeleton */
+.skeletonName {
+    width: 180px;
+    height: 28px;
+    margin-bottom: 0.5rem;
+}
+
+/* Tag Skeleton */
+.skeletonTag {
+    width: 100px;
+    height: 18px;
+}
+
+/* Info Section Skeleton */
+.infoSection {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.25rem 0;
+    border-top: 1px solid var(--card-border);
+    border-bottom: 1px solid var(--card-border);
+}
+
+/* Info Row Skeleton */
+.skeletonRow {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.skeletonIcon {
+    width: 24px;
+    height: 24px;
+    border-radius: var(--radius-sm);
+    flex-shrink: 0;
+}
+
+.skeletonText {
+    height: 18px;
+    flex: 1;
+    max-width: 200px;
+}
+
+/* Buttons Skeleton */
+.actionsSection {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+}
+
+.skeletonBtn {
+    flex: 1;
+    height: 48px;
+    border-radius: var(--radius-sm);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .skeletonCard {
+        padding: 1.5rem;
+        border-radius: var(--radius-md);
+    }
+
+    .skeletonAvatar {
+        width: 100px;
+        height: 100px;
+    }
+
+    .actionsSection {
+        flex-direction: column;
+    }
+}
